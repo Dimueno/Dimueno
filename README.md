@@ -46,9 +46,9 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 
 - **Engenharia de Software**, Anhanguera, concluída no 2º semestre de 2026
 - **Bacharelado em Administração**, 2019
-- Curso prático de manutenção de computadores (hardware)
 
 ## 📫 Contato
 
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=5531999791000)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nanndocruz)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:fernandocruzreis@gmail.com)
