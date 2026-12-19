@@ -43,6 +43,7 @@ To work in **technical support, infrastructure and software development**, combi
 
 - **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: free web tool to build a business plan step by step, with calculations and a final report (JavaScript).
 - **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: Brazilian payroll (CLT) checking calculator for salary and vacation pay, with INSS, income tax (IRRF) and FGTS (HTML, CSS and JavaScript).
+- **[calculadora-subrede](https://github.com/Dimueno/calculadora-subrede)**: IPv4 subnet calculator for CCNA study, with binary view, network splitting, VLSM, practice mode and 7 languages ([live demo](https://dimueno.github.io/calculadora-subrede/)) (HTML, CSS and JavaScript).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project.
 
 ## 📚 Education
