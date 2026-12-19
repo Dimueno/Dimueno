@@ -42,6 +42,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 ## 🚀 Projetos
 
 - **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: ferramenta web gratuita para elaborar um plano de negócios passo a passo, com cálculos e relatório final (JavaScript).
+- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: calculadora de conferência de folha de pagamento CLT, com cálculo de salário e férias, INSS, IRRF e FGTS (HTML, CSS e JavaScript).
 - **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python.
 
 ## 📚 Formação
