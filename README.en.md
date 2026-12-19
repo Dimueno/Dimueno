@@ -1,4 +1,4 @@
-[🇧🇷 Versão em português](README.md)
+[![Português](https://img.shields.io/badge/Leia_em-Português_(BR)-009C3B?style=flat)](README.md)
 
 # Hi, I'm Fernando! 👋
 
