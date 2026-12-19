@@ -1,18 +1,54 @@
-### Olá mundo! 🧑🏻‍💻
+# Olá, eu sou o Fernando! 👋
 
-Sou estudante do curso de Engenharia de Software na Faculdade Anhanguera e possuo grande interesse na área de tecnologia. Concentro meus esforços no aprimoramento dos conhecimentos em HTML, CSS e JavaScript, além de ter familiaridade com os programas de desenvolvimento, como VS Code, Visual Paradigm e VisualG.
+**Engenheiro de Software (formado em 2026)** · Bacharel em Administração · **+5 anos em Departamento Pessoal e folha de pagamento** · Atuando em **TI** desde 2025
 
-Estou entusiasmado em aprender e contribuir efetivamente com equipes de desenvolvimento, buscando constantemente a excelência em minha formação acadêmica e profissional.
+📍 Sete Lagoas/MG · Home office ou presencial
 
-## 🔗 Links
-<p align="center"> 
-  <a href="https://api.whatsapp.com/send?phone=5531999791000"> 
-    <img src="https://img.shields.io/badge/WhatsApp-Fale%20comigo-green?style=for-the-badge&logo=whatsapp&logoColor=white"> 
-  </a> 
-  <a href="mailto:fernandocruzreis@gmail.com"> 
-    <img src="https://img.shields.io/badge/Email-Mande%20um%20email-red?style=for-the-badge&logo=gmail&logoColor=white"> 
-  </a> 
-  <a href="https://www.linkedin.com/in/nanndocruz/"> 
-    <img src="https://img.shields.io/badge/LinkedIn-Conecte–se%20comigo-blue?style=for-the-badge&logo=linkedin&logoColor=white"> 
-  </a> 
-</p>
+---
+
+## 🎯 Objetivo
+
+Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, unindo a formação em Engenharia de Software à experiência prática em manutenção, redes e sistemas corporativos.
+
+## 💼 Experiência
+
+**TI, profissional autônomo (MEI), desde 07/2025**
+- Manutenção preventiva e corretiva, formatação e montagem de computadores
+- Suporte e configuração de redes para clientes
+- Desenvolvimento de sistemas e sites web
+
+**Departamento Pessoal e folha de pagamento, mais de 5 anos**
+- Processamento e conferência da folha, rotinas de DP e atendimento de chamados
+- Sistemas corporativos: Datasul, RM, Protheus, Domínio e Salesforce (chamados)
+
+**Outras atividades**
+- Instrutor de informática voluntário
+- Gestor cultural: elaboração de projetos culturais
+
+## 🛠️ Competências técnicas
+
+- **Suporte e infraestrutura:** hardware, formatação, manutenção de computadores, redes
+- **Desenvolvimento:** sistemas web e engenharia de software
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
+## 🚀 Projetos
+
+- **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: ferramenta web gratuita para elaborar um plano de negócios passo a passo, com cálculos e relatório final (JavaScript).
+- **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python.
+
+## 📚 Formação
+
+- **Engenharia de Software**, Anhanguera, concluída no 2º semestre de 2026
+- **Bacharelado em Administração**, 2019
+- Curso prático de manutenção de computadores (hardware)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nanndocruz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:fernandocruzreis@gmail.com)
