@@ -44,6 +44,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: ferramenta web gratuita para elaborar um plano de negócios passo a passo, com cálculos e relatório final (JavaScript).
 - **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: calculadora de conferência de folha de pagamento CLT, com cálculo de salário e férias, INSS, IRRF e FGTS (HTML, CSS e JavaScript).
 - **[calculadora-subrede](https://github.com/Dimueno/calculadora-subrede)**: calculadora de sub-redes IPv4 para estudo de CCNA, com visão em binário, divisão de rede, VLSM, modo treino e 7 idiomas ([demo](https://dimueno.github.io/calculadora-subrede/)) (HTML, CSS e JavaScript).
+- **[estacionamento](https://github.com/Dimueno/estacionamento)**: sistema desktop de gerenciamento de estacionamento para Windows, com pátio, caixa, pagamentos (dinheiro, Pix e cartão), nota fiscal, 2ª via de recibos, backup automático e instalador (Python, Tkinter e SQLite).
 - **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python.
 
 ## 📚 Formação
