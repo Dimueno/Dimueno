@@ -1,3 +1,5 @@
+[🇺🇸 English version](README.en.md)
+
 # Olá, eu sou o Fernando! 👋
 
 **Engenheiro de Software** · Bacharel em Administração · **+5 anos em Departamento Pessoal e folha de pagamento** · Atuando em **TI** desde 2025
