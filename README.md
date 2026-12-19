@@ -1,6 +1,6 @@
 # Olá, eu sou o Fernando! 👋
 
-**Engenheiro de Software (formado em 2026)** · Bacharel em Administração · **+5 anos em Departamento Pessoal e folha de pagamento** · Atuando em **TI** desde 2025
+**Engenheiro de Software** · Bacharel em Administração · **+5 anos em Departamento Pessoal e folha de pagamento** · Atuando em **TI** desde 2025
 
 📍 Sete Lagoas/MG · Home office ou presencial
 
@@ -44,7 +44,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 
 ## 📚 Formação
 
-- **Engenharia de Software**, Anhanguera, concluída no 2º semestre de 2026
+- **Engenharia de Software**, 2026
 - **Bacharelado em Administração**, 2019
 
 ## 📫 Contato
