@@ -42,6 +42,7 @@ To work in **technical support, infrastructure and software development**, combi
 ## 🚀 Projects
 
 - **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: free web tool to build a business plan step by step, with calculations and a final report (JavaScript).
+- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: Brazilian payroll (CLT) checking calculator for salary and vacation pay, with INSS, income tax (IRRF) and FGTS (HTML, CSS and JavaScript).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project.
 
 ## 📚 Education
