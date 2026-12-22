@@ -47,6 +47,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **[estacionamento](https://github.com/Dimueno/estacionamento)**: desktop parking-lot management system for Windows, with lot control, cash register, payments (cash, Pix and card), invoices, receipt reprints, automatic backup and installer (Python, Tkinter and SQLite).
 - **[estacionamento-web](https://github.com/Dimueno/estacionamento-web)**: web, multi-company (SaaS) version of the parking system, with a master panel, plans and subscriptions, lot control, cash register, customers, reports, marketing and customer-authorized support (Python, FastAPI and PostgreSQL).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
+- **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: personal "link in bio" page for social media, with light and dark themes and a single configuration file (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/link-na-bio/).
 
 ## 📚 Education
 

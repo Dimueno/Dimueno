@@ -47,6 +47,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **[estacionamento](https://github.com/Dimueno/estacionamento)**: sistema desktop de gerenciamento de estacionamento para Windows, com pátio, caixa, pagamentos (dinheiro, Pix e cartão), nota fiscal, 2ª via de recibos, backup automático e instalador (Python, Tkinter e SQLite).
 - **[estacionamento-web](https://github.com/Dimueno/estacionamento-web)**: versão web e multiempresa (SaaS) do sistema de estacionamento, com painel master, planos e mensalidades, pátio, caixa, clientes, relatórios, marketing e suporte com autorização do cliente (Python, FastAPI e PostgreSQL).
 - **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python · [testar no navegador](https://dimueno.github.io/SIME/).
+- **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: página de links pessoal para redes sociais, com tema claro e escuro e um único arquivo de configuração (HTML, CSS e JavaScript) · [testar no navegador](https://dimueno.github.io/link-na-bio/).
 
 ## 📚 Formação
 
