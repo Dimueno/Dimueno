@@ -41,12 +41,12 @@ To work in **technical support, infrastructure and software development**, combi
 
 ## 🚀 Projects
 
-- **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: free web tool to build a business plan step by step, with calculations and a final report (JavaScript).
-- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: Brazilian payroll (CLT) checking calculator for salary and vacation pay, with INSS, income tax (IRRF) and FGTS (HTML, CSS and JavaScript).
+- **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: free web tool to build a business plan step by step, with calculations and a final report (JavaScript) · [live demo](https://dimueno.github.io/plano-de-negocios/).
+- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: Brazilian payroll (CLT) checking calculator for salary and vacation pay, with INSS, income tax (IRRF) and FGTS (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/conferencia-folha-clt/).
 - **[calculadora-subrede](https://github.com/Dimueno/calculadora-subrede)**: IPv4 subnet calculator for CCNA study, with binary view, network splitting, VLSM, practice mode and 7 languages ([live demo](https://dimueno.github.io/calculadora-subrede/)) (HTML, CSS and JavaScript).
 - **[estacionamento](https://github.com/Dimueno/estacionamento)**: desktop parking-lot management system for Windows, with lot control, cash register, payments (cash, Pix and card), invoices, receipt reprints, automatic backup and installer (Python, Tkinter and SQLite).
 - **[estacionamento-web](https://github.com/Dimueno/estacionamento-web)**: web, multi-company (SaaS) version of the parking system, with a master panel, plans and subscriptions, lot control, cash register, customers, reports, marketing and customer-authorized support (Python, FastAPI and PostgreSQL).
-- **[SIME](https://github.com/Dimueno/SIME)**: Python project.
+- **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
 
 ## 📚 Education
 

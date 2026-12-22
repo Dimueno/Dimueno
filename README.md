@@ -41,12 +41,12 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 
 ## 🚀 Projetos
 
-- **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: ferramenta web gratuita para elaborar um plano de negócios passo a passo, com cálculos e relatório final (JavaScript).
-- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: calculadora de conferência de folha de pagamento CLT, com cálculo de salário e férias, INSS, IRRF e FGTS (HTML, CSS e JavaScript).
+- **[plano-de-negocios](https://github.com/Dimueno/plano-de-negocios)**: ferramenta web gratuita para elaborar um plano de negócios passo a passo, com cálculos e relatório final (JavaScript) · [testar no navegador](https://dimueno.github.io/plano-de-negocios/).
+- **[conferencia-folha-clt](https://github.com/Dimueno/conferencia-folha-clt)**: calculadora de conferência de folha de pagamento CLT, com cálculo de salário e férias, INSS, IRRF e FGTS (HTML, CSS e JavaScript) · [testar no navegador](https://dimueno.github.io/conferencia-folha-clt/).
 - **[calculadora-subrede](https://github.com/Dimueno/calculadora-subrede)**: calculadora de sub-redes IPv4 para estudo de CCNA, com visão em binário, divisão de rede, VLSM, modo treino e 7 idiomas ([demo](https://dimueno.github.io/calculadora-subrede/)) (HTML, CSS e JavaScript).
 - **[estacionamento](https://github.com/Dimueno/estacionamento)**: sistema desktop de gerenciamento de estacionamento para Windows, com pátio, caixa, pagamentos (dinheiro, Pix e cartão), nota fiscal, 2ª via de recibos, backup automático e instalador (Python, Tkinter e SQLite).
 - **[estacionamento-web](https://github.com/Dimueno/estacionamento-web)**: versão web e multiempresa (SaaS) do sistema de estacionamento, com painel master, planos e mensalidades, pátio, caixa, clientes, relatórios, marketing e suporte com autorização do cliente (Python, FastAPI e PostgreSQL).
-- **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python.
+- **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python · [testar no navegador](https://dimueno.github.io/SIME/).
 
 ## 📚 Formação
 
