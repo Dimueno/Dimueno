@@ -32,11 +32,12 @@ To work in **technical support, infrastructure and software development**, combi
 - **Support and infrastructure:** hardware, formatting, computer maintenance, networking and IPv4 subnetting (VLSM)
 - **Languages:** Python, JavaScript, HTML, CSS, SQL (PL/pgSQL), PowerShell and Batch
 - **Back end and databases:** FastAPI, Jinja2, PostgreSQL, SQLite and TinyDB
-- **Development:** web and desktop (Tkinter) systems and software engineering
-- **Testing and deployment:** pytest, Ruff, Docker, GitHub Actions and GitHub Pages
+- **Development:** web and desktop (Tkinter) systems, Python in the browser (Pyodide) and software engineering
+- **Testing and deployment:** pytest, Node.js, Ruff, PyInstaller, Docker, GitHub Actions and GitHub Pages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)

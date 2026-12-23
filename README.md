@@ -32,11 +32,12 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **Suporte e infraestrutura:** hardware, formatação, manutenção de computadores, redes e sub-redes IPv4 (VLSM)
 - **Linguagens:** Python, JavaScript, HTML, CSS, SQL (PL/pgSQL), PowerShell e Batch
 - **Back-end e bancos de dados:** FastAPI, Jinja2, PostgreSQL, SQLite e TinyDB
-- **Desenvolvimento:** sistemas web e desktop (Tkinter) e engenharia de software
-- **Testes e publicação:** pytest, Ruff, Docker, GitHub Actions e GitHub Pages
+- **Desenvolvimento:** sistemas web e desktop (Tkinter), Python no navegador (Pyodide) e engenharia de software
+- **Testes e publicação:** pytest, Node.js, Ruff, PyInstaller, Docker, GitHub Actions e GitHub Pages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
