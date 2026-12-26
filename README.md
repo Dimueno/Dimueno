@@ -32,7 +32,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **Suporte e infraestrutura:** hardware, formatação, manutenção de computadores, redes e sub-redes IPv4 (VLSM)
 - **Linguagens:** Python, JavaScript, HTML, CSS, SQL (PL/pgSQL), PowerShell e Batch
 - **Back-end e bancos de dados:** FastAPI, Flask, Jinja2, PostgreSQL, SQLite e TinyDB
-- **Desenvolvimento:** sistemas web e desktop (Tkinter), Python no navegador (Pyodide) e engenharia de software
+- **Desenvolvimento:** sistemas web e desktop (Tkinter), Python no navegador (Pyodide), jogos em Canvas 2D com Web Audio e engenharia de software
 - **Testes e publicação:** pytest, Node.js, Ruff, PyInstaller, Docker, GitHub Actions e GitHub Pages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -62,6 +62,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **[formularios-saas](https://github.com/Dimueno/formularios-saas)**: plataforma SaaS de formulários online no estilo Google Forms, com várias organizações isoladas, editor com seções e anexos, planos e cobrança simulada, gráficos e exportação para Excel (Python, Flask, SQLite/PostgreSQL e JavaScript).
 - **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python · [testar no navegador](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: página de links pessoal para redes sociais, com tema claro e escuro e um único arquivo de configuração (HTML, CSS e JavaScript) · [testar no navegador](https://dimueno.github.io/link-na-bio/).
+- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: jogo infantil de navegador em que o pug Evaristo viaja pelo mundo, com três níveis de dificuldade, celular, tablet e computador e certificado em PDF (HTML, CSS, JavaScript, Canvas e Web Audio) · [testar no navegador](https://dimueno.github.io/aventuras-do-evaristo/).
 
 ## 📚 Formação
 

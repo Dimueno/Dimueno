@@ -32,7 +32,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **Support and infrastructure:** hardware, formatting, computer maintenance, networking and IPv4 subnetting (VLSM)
 - **Languages:** Python, JavaScript, HTML, CSS, SQL (PL/pgSQL), PowerShell and Batch
 - **Back end and databases:** FastAPI, Flask, Jinja2, PostgreSQL, SQLite and TinyDB
-- **Development:** web and desktop (Tkinter) systems, Python in the browser (Pyodide) and software engineering
+- **Development:** web and desktop (Tkinter) systems, Python in the browser (Pyodide), Canvas 2D games with Web Audio and software engineering
 - **Testing and deployment:** pytest, Node.js, Ruff, PyInstaller, Docker, GitHub Actions and GitHub Pages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -62,6 +62,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **[formularios-saas](https://github.com/Dimueno/formularios-saas)**: multi-tenant online forms SaaS in the style of Google Forms, with isolated organisations, an editor with sections and attachments, plans and simulated billing, charts and Excel export (Python, Flask, SQLite/PostgreSQL and JavaScript).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: personal "link in bio" page for social media, with light and dark themes and a single configuration file (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/link-na-bio/).
+- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: children's browser game where Evaristo the pug travels around the world, with three difficulty levels, phone, tablet and desktop layouts and a PDF certificate (HTML, CSS, JavaScript, Canvas and Web Audio) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
 
 ## 📚 Education
 
