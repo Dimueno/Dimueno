@@ -44,6 +44,7 @@ To work in **technical support, infrastructure and software development**, combi
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
@@ -63,7 +64,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **cadastro-mediunico** (private repository): multi-house (SaaS) web system to register members of religious houses, with data isolated per house, a platform-owner panel, plans and limits, backups and a consent form (JavaScript, Node.js and SQLite).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: personal "link in bio" page for social media, with light and dark themes and a single configuration file (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/link-na-bio/).
-- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: children's browser game where Evaristo the pug travels around the world, with three difficulty levels, phone, tablet and desktop layouts and a PDF certificate (HTML, CSS, JavaScript, Canvas and Web Audio) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
+- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: children's browser games starring Evaristo the pug: a trip around the world and a memory game, with an online ranking and a PDF certificate, on phone, tablet and desktop (HTML, CSS, JavaScript, Canvas, Web Audio and Supabase) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
 
 ## 📚 Education
 
