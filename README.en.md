@@ -64,7 +64,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **cadastro-mediunico** (private repository): multi-house (SaaS) web system to register members of religious houses, with data isolated per house, a platform-owner panel, plans and limits, backups and a consent form (JavaScript, Node.js and SQLite).
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: personal "link in bio" page for social media, with light and dark themes and a single configuration file (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/link-na-bio/).
-- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: children's browser games starring Evaristo the pug: a trip around the world and a memory game, with an online ranking and a PDF certificate, on phone, tablet and desktop (HTML, CSS, JavaScript, Canvas, Web Audio and Supabase) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
+- **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: five browser games for children starring Evaristo the pug (world trip, memory, bone rain, jigsaw and quiz), with ratings and a PDF certificate, on phone, tablet and desktop (HTML, CSS, JavaScript, Canvas and Web Audio) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
 
 ## 📚 Education
 
