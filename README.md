@@ -65,6 +65,7 @@ Atuar em **suporte técnico, infraestrutura e desenvolvimento de sistemas**, uni
 - **[SIME](https://github.com/Dimueno/SIME)**: projeto em Python · [testar no navegador](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: página de links pessoal para redes sociais, com tema claro e escuro e um único arquivo de configuração (HTML, CSS e JavaScript) · [testar no navegador](https://dimueno.github.io/link-na-bio/).
 - **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: cinco jogos infantis de navegador do pug Evaristo (volta ao mundo, memória, chuva de ossinhos, quebra-cabeça e quiz), com notas e certificado em PDF, no celular, tablet e computador (HTML, CSS, JavaScript, Canvas e Web Audio) · [testar no navegador](https://dimueno.github.io/aventuras-do-evaristo/).
+- **[patrulha-foguete](https://github.com/Dimueno/patrulha-foguete)**: jogo de nave para navegador, com um foguete contra meteoros e discos voadores, no computador e no celular (HTML, CSS, JavaScript, Canvas e Web Audio) · [testar no navegador](https://dimueno.github.io/patrulha-foguete/).
 
 ## 📚 Formação
 

@@ -65,6 +65,7 @@ To work in **technical support, infrastructure and software development**, combi
 - **[SIME](https://github.com/Dimueno/SIME)**: Python project · [live demo](https://dimueno.github.io/SIME/).
 - **[link-na-bio](https://github.com/Dimueno/link-na-bio)**: personal "link in bio" page for social media, with light and dark themes and a single configuration file (HTML, CSS and JavaScript) · [live demo](https://dimueno.github.io/link-na-bio/).
 - **[aventuras-do-evaristo](https://github.com/Dimueno/aventuras-do-evaristo)**: five browser games for children starring Evaristo the pug (world trip, memory, bone rain, jigsaw and quiz), with ratings and a PDF certificate, on phone, tablet and desktop (HTML, CSS, JavaScript, Canvas and Web Audio) · [live demo](https://dimueno.github.io/aventuras-do-evaristo/).
+- **[patrulha-foguete](https://github.com/Dimueno/patrulha-foguete)**: browser space shooter with a rocket against meteors and flying saucers, on desktop and mobile (HTML, CSS, JavaScript, Canvas and Web Audio) · [live demo](https://dimueno.github.io/patrulha-foguete/).
 
 ## 📚 Education
 
